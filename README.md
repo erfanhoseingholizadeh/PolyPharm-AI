@@ -75,7 +75,6 @@ A hybrid **AI + rule-based** safety mechanism.
 
 * Built with **Streamlit**
 * Zero-distraction UI
-* Fixed status footer
 * Real-time inference
 
 ---
@@ -130,13 +129,7 @@ python -m src.polypharm_graph.train
 
 * Output: overwrites `model_final.pt` with new weights
 
-### 3. CLI Risk Scanner
 
-Scan random drug pairs directly from the terminal:
-
-```bash
-python -m src.polypharm_graph.scan
-```
 
 ---
 
